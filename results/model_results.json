@@ -1,0 +1,38 @@
+{
+  "train_retries": 7728,
+  "test_retries": 4757,
+  "test_retry_success_rate_pct": 58.86,
+  "models": {
+    "rule_by_reason": {
+      "test_auc": 0.675,
+      "test_log_loss": 0.621
+    },
+    "logistic_regression": {
+      "test_auc": 0.714,
+      "test_log_loss": 0.606
+    },
+    "boosted_trees": {
+      "test_auc": 0.714,
+      "test_log_loss": 0.607
+    },
+    "no_model_same_score_for_everyone": {
+      "test_auc": 0.5,
+      "test_log_loss": 0.678
+    }
+  },
+  "logistic_odds_ratios": {
+    "after Bank_Timeout": 1.9,
+    "after Insufficient_Funds": 0.36,
+    "after Peak_Hour_Congestion": 1.89,
+    "after Pre_Debit_Notification_Missing": 1.89,
+    "is_peak": 0.42,
+    "attempt_3": 0.91
+  },
+  "skip_insufficient_funds_rule_on_test_months": {
+    "retries_sent": 3033,
+    "retries_saved": 1724,
+    "retries_saved_pct": 36.2,
+    "recovered_payments_lost": 639,
+    "share_of_recoveries_lost_pct": 22.8
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "rows": 50000,
+  "payment_cycles": 37515,
+  "first_attempt_failures": 9076,
+  "first_attempt_failure_rate_pct": 24.19,
+  "finally_unrecovered_cycles": 1589,
+  "finally_unrecovered_pct_of_cycles": 4.24,
+  "share_of_first_failures_recovered_by_retries_pct": 82.49,
+  "peak_first_attempts": 19046,
+  "peak_failure_rate_pct": 32.68,
+  "offpeak_failure_rate_pct": 15.44,
+  "peak_failure_mix_pct": {
+    "system": 67.29,
+    "insufficient_funds": 22.17,
+    "notice_missing": 10.54
+  },
+  "offpeak_failure_mix_pct": {
+    "system": 29.63,
+    "insufficient_funds": 48.25,
+    "notice_missing": 22.12
+  },
+  "retries_sent": 12485,
+  "retries_recovered": 7487,
+  "retry_success_rate_pct": 59.97,
+  "retry_success_by_previous_reason_pct": {
+    "Bank_Timeout": 72.8,
+    "Insufficient_Funds": 38.6,
+    "Peak_Hour_Congestion": 68.9,
+    "Pre_Debit_Notification_Missing": 76.4
+  },
+  "retries_after_insufficient_funds": 4419,
+  "share_of_all_retries_after_insufficient_funds_pct": 35.39,
+  "wasted_retries_after_insufficient_funds": 2713,
+  "share_of_all_failed_retries_after_insufficient_funds_pct": 54.28,
+  "retry_gap_hours_unique_values": [
+    24.0
+  ],
+  "retries_in_3_to_5am": 167,
+  "retry_success_3_to_5am_pct": 66.47,
+  "retry_success_other_hours_pct": 59.88,
+  "retry_success_by_reason_and_slot_pct": {
+    "Bank_Timeout": {
+      "peak_slot": {
+        "success_pct": 66.51,
+        "retries": 1950
+      },
+      "off_peak_slot": {
+        "success_pct": 85.94,
+        "retries": 932
+      }
+    },
+    "Insufficient_Funds": {
+      "peak_slot": {
+        "success_pct": 30.28,
+        "retries": 2338
+      },
+      "off_peak_slot": {
+        "success_pct": 47.96,
+        "retries": 2081
+      }
+    },
+    "Peak_Hour_Congestion": {
+      "peak_slot": {
+        "success_pct": 68.69,
+        "retries": 3647
+      },
+      "off_peak_slot": {
+        "success_pct": 81.97,
+        "retries": 61
+      }
+    },
+    "Pre_Debit_Notification_Missing": {
+      "peak_slot": {
+        "success_pct": 68.37,
+        "retries": 784
+      },
+      "off_peak_slot": {
+        "success_pct": 85.55,
+        "retries": 692
+      }
+    }
+  },
+  "timing_scenario_upper_bound": {
+    "assumption": "peak slot retries after system failures succeed as often as off-peak ones",
+    "system_failure_retries_in_peak_slot": 5597,
+    "peak_slot_success_pct": 67.93,
+    "off_peak_slot_success_pct": 85.7,
+    "extra_recovered_payments": 995,
+    "retry_success_rate_after_pct": 67.93,
+    "retry_success_rate_before_pct": 59.97,
+    "share_of_failed_retries_recovered_pct": 19.9
+  },
+  "eventual_recovery_by_first_failure_reason_pct": {
+    "Bank_Timeout": 89.83,
+    "Insufficient_Funds": 67.67,
+    "Peak_Hour_Congestion": 87.54,
+    "Pre_Debit_Notification_Missing": 90.52
+  },
+  "ab_test": {
+    "retry_success_baseline_pct": 59.97,
+    "retry_success_plus_5_points_retries_per_arm": 1467,
+    "retry_success_plus_8_points_retries_per_arm": 561,
+    "baseline_recovery_for_insufficient_funds_pct": 67.67,
+    "funds_nudge_plus_5_points_users_per_arm": 1309,
+    "insufficient_funds_first_failures_in_data": 2756
+  }
+}

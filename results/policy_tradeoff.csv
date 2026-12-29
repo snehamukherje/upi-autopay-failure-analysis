@@ -1,0 +1,15 @@
+scoring,skip_lowest_pct_of_retries,retries_sent,retries_saved,recovered_payments,recovered_payments_lost,share_of_recoveries_kept_pct,success_per_retry_pct
+rule_by_reason,0,4757,0,2800,0,100.0,58.9
+rule_by_reason,10,4281,476,2614,186,93.4,61.1
+rule_by_reason,20,3806,951,2434,366,86.9,64.0
+rule_by_reason,30,3330,1427,2266,534,80.9,68.0
+rule_by_reason,35,3092,1665,2175,625,77.7,70.3
+rule_by_reason,40,2854,1903,2038,762,72.8,71.4
+rule_by_reason,50,2379,2378,1706,1094,60.9,71.7
+logistic_regression,0,4757,0,2800,0,100.0,58.9
+logistic_regression,10,4281,476,2669,131,95.3,62.3
+logistic_regression,20,3806,951,2516,284,89.9,66.1
+logistic_regression,30,3330,1427,2301,499,82.2,69.1
+logistic_regression,35,3092,1665,2186,614,78.1,70.7
+logistic_regression,40,2854,1903,2051,749,73.2,71.9
+logistic_regression,50,2379,2378,1760,1040,62.9,74.0

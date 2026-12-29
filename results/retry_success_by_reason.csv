@@ -1,0 +1,5 @@
+prev_reason,retries,recovered,success_rate_pct,ci95_pct
+Bank_Timeout,2882,2098,72.8,1.62
+Insufficient_Funds,4419,1706,38.6,1.44
+Peak_Hour_Congestion,3708,2555,68.9,1.49
+Pre_Debit_Notification_Missing,1476,1128,76.4,2.17
