@@ -35,10 +35,10 @@ Read the product thinking in [docs/PRD.md](docs/PRD.md) and [docs/DECISION_MEMO.
 | `docs/PRD.md` | One page product requirements: problem, metrics, rules, A/B test plan, risks |
 | `docs/DECISION_MEMO.md` | Rules first, model later, and why |
 | `subscription_logs.csv` | The simulated payment logs (50,000 rows) |
-| `Smart-Retry Auto-Pay Recovery.pdf` | The strategy deck from the first version of this project |
+| `Smart-Retry-Case-Study-Deck.pdf` | Four slide case study deck. Every number in it comes from `results/` |
 | `untitled1.py`, `Untitled1.ipynb` | The first draft script. It makes a simpler dataset (no bank or amount columns), so it does not produce `subscription_logs.csv` |
 
-The deck was made before the numbers were made reproducible. Where figures differ, use this README and `results/`.
+The first version of the deck used numbers that the code could not reproduce, so it was replaced. It is still in the git history.
 
 ## Run it
 
