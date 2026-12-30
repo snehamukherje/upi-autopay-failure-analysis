@@ -8,7 +8,7 @@ When a recurring payment fails, what should a platform do next? Retry the same w
 
 ## What I found
 
-All numbers come from `analysis.py` and `retry_model.py` (see `results/`).
+All numbers come from `analysis.py` and `retry_model.py` (see `results/`). The core ones can also be checked in plain SQL (`sql/queries.sql`).
 
 | | Number |
 | :--- | :--- |
@@ -31,12 +31,12 @@ Read the product thinking in [docs/PRD.md](docs/PRD.md) and [docs/DECISION_MEMO.
 | File | What it is |
 | :--- | :--- |
 | `analysis.py` | Computes every headline number. Writes `results/metrics.json`, `results/retry_success_by_reason.csv`, `results/charts.png` |
+| `sql/queries.sql`, `run_sql.py` | The core failure and retry numbers in SQL (window functions, CTEs), run on SQLite |
 | `retry_model.py` | Compares a rule, logistic regression and boosted trees on later months. Writes `results/model_results.json`, `results/policy_tradeoff.csv` |
 | `docs/PRD.md` | One page product requirements: problem, metrics, rules, A/B test plan, risks |
 | `docs/DECISION_MEMO.md` | Rules first, model later, and why |
 | `subscription_logs.csv` | The simulated payment logs (50,000 rows) |
 | `Smart-Retry-Case-Study-Deck.pdf` | Four slide case study deck. Every number in it comes from `results/` |
-| `untitled1.py`, `Untitled1.ipynb` | The first draft script. It makes a simpler dataset (no bank or amount columns), so it does not produce `subscription_logs.csv` |
 
 The first version of the deck used numbers that the code could not reproduce, so it was replaced. It is still in the git history.
 
@@ -46,6 +46,7 @@ The first version of the deck used numbers that the code could not reproduce, so
 pip install -r requirements.txt
 python analysis.py
 python retry_model.py
+python run_sql.py
 ```
 
 ## Limits, stated plainly
